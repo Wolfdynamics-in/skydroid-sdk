@@ -1,0 +1,14 @@
+name: skydroid_sdk
+description: >-
+  Control Skydroid gimbal cameras (C14, C12, C13, C11, C10 Pro and others on
+  the same protocol) over the "#TP" UDP protocol: gimbal, zoom, lens, photo,
+  recording, SD card and laser range.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
