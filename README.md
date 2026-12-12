@@ -44,9 +44,7 @@ dependencies:
       ref: <commit sha>
 ```
 
-The repository is private, so `dart pub get` needs read access to it through your git client, for
-example the GitHub CLI credential helper (`gh auth setup-git`) or a personal access token. For local
-work, use `path: ../skydroid-sdk` instead.
+For local work on the package itself, use `path: ../skydroid-sdk` instead.
 
 **Android:** a Flutter app needs `<uses-permission android:name="android.permission.INTERNET"/>`
 in `android/app/src/main/AndroidManifest.xml`. Debug builds get it automatically and release
